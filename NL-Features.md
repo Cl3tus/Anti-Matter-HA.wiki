@@ -54,6 +54,9 @@ Zie [Home Assistant-koppeling](NL-Home-Assistant-Link).
   QR-kaartenraster om voor een filterbare, spreadsheet-achtige tabel (je filters blijven
   actief).
   - In tabelweergave opent een enkele klik op de **naam** van een code de quickview-popup.
+- In de quickview-popup vergroot je met één klik op de QR deze **schermvullend** om te
+  scannen; diezelfde popup kan ook naar de *apparaat-toevoegen*-flow van Home Assistant
+  springen (zie [Home Assistant-koppeling](NL-Home-Assistant-Link)).
 - Dubbelklik op een QR-afbeelding (in het raster of in de quickview-popup) om direct de
   Matter-decodeerweergave te openen.
 - De **Negatief**-knop (bovenbalk) toont QR-codes in negatief voor beter lezen op donkere

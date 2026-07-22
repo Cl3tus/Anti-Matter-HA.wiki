@@ -2,44 +2,54 @@
 
 # Screenshots
 
-_This page is a placeholder — screenshots aren't uploaded yet._
+Images are served from the add-on repository under
+[`docs/screenshots/en/`](https://github.com/Cl3tus/Anti-Matter-HA/tree/main/docs/screenshots/en).
+Each shot appears here as soon as its PNG is pushed there — see that folder's
+[`README`](https://github.com/Cl3tus/Anti-Matter-HA/blob/main/docs/screenshots/README.md)
+for the file names and capture tips (use a **dummy code** — these are public).
 
-## Where to add them
+## Main views
 
-The wiki is its own git repository, separate from the add-on's source code. To add
-screenshots:
+**Grid (QR card) view**
 
-1. Go to this wiki's **any page → Edit**, and use GitHub's drag-and-drop image upload in
-   the editor toolbar — GitHub stores the image and inserts a Markdown link automatically.
-   This is the easiest way and needs no git access.
-2. Or, clone the wiki repository directly and add images under an `images/` folder:
-   ```
-   git clone https://github.com/Cl3tus/Anti-Matter-HA.wiki.git
-   cd Anti-Matter-HA.wiki
-   mkdir -p images
-   cp /path/to/screenshot.png images/grid-view.png
-   git add images/grid-view.png
-   git commit -m "Add grid view screenshot"
-   git push
-   ```
-   Then reference it from any wiki page as:
-   ```markdown
-   ![Grid view](images/grid-view.png)
-   ```
+<img src="https://raw.githubusercontent.com/Cl3tus/Anti-Matter-HA/main/docs/screenshots/en/grid-view.png" alt="Grid view" width="820">
 
-## Suggested screenshots
+**Table view**
 
-A good set to cover the app's main views:
+<img src="https://raw.githubusercontent.com/Cl3tus/Anti-Matter-HA/main/docs/screenshots/en/table-view.png" alt="Table view" width="820">
 
-- The **grid (QR card) view** with a few codes and categories visible.
-- The **table view** (grid/table toggle, bottom-right).
-- The **New/Edit code dialog**, ideally with the Matter decode section expanded.
-- The **Connectivity filter dropdown** open, showing the checkboxes.
-- The **quick-view popup** for a code.
-- The **Trash dialog**.
-- The **Backup dialog** with a schedule configured.
-- Dark theme vs. light theme, side by side.
+**New / Edit code dialog**
 
-Once images are added here, replace this page's content with the images (English) and
-update [NL-Screenshots](NL-Screenshots) to match (same images, Dutch captions) — or simply
-link back to this page if you'd rather not duplicate images per language.
+<img src="https://raw.githubusercontent.com/Cl3tus/Anti-Matter-HA/main/docs/screenshots/en/edit-dialog.png" alt="Edit code dialog" width="500">
+
+**Connectivity filter**
+
+<img src="https://raw.githubusercontent.com/Cl3tus/Anti-Matter-HA/main/docs/screenshots/en/filter-connectivity.png" alt="Connectivity filter dropdown" width="500">
+
+## Home Assistant link & pairing assist
+
+**Searchable device field**
+
+<img src="https://raw.githubusercontent.com/Cl3tus/Anti-Matter-HA/main/docs/screenshots/en/ha-device-search.png" alt="Searchable Home Assistant device field" width="500">
+
+**Auto-match suggestion**
+
+<img src="https://raw.githubusercontent.com/Cl3tus/Anti-Matter-HA/main/docs/screenshots/en/ha-device-suggestion.png" alt="Suggested device auto-match" width="500">
+
+**Quick-view with Home Assistant links**
+
+<img src="https://raw.githubusercontent.com/Cl3tus/Anti-Matter-HA/main/docs/screenshots/en/quickview-ha-links.png" alt="Quick-view with Add in Home Assistant and Open device buttons" width="440">
+
+**Fullscreen scannable QR**
+
+<img src="https://raw.githubusercontent.com/Cl3tus/Anti-Matter-HA/main/docs/screenshots/en/qr-fullscreen.png" alt="Fullscreen scannable QR" width="440">
+
+## Trash & backups
+
+**Trash dialog**
+
+<img src="https://raw.githubusercontent.com/Cl3tus/Anti-Matter-HA/main/docs/screenshots/en/trash-dialog.png" alt="Trash dialog" width="500">
+
+**Backup dialog**
+
+<img src="https://raw.githubusercontent.com/Cl3tus/Anti-Matter-HA/main/docs/screenshots/en/backup-dialog.png" alt="Backup dialog with a schedule" width="500">

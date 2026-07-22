@@ -2,47 +2,54 @@
 
 # Screenshots
 
-_Deze pagina is een placeholder — er zijn nog geen screenshots geüpload._
+De afbeeldingen komen uit de add-on-repository, uit
+[`docs/screenshots/nl/`](https://github.com/Cl3tus/Anti-Matter-HA/tree/main/docs/screenshots/nl).
+Elke opname verschijnt hier zodra de PNG daar is gepusht — zie de
+[`README`](https://github.com/Cl3tus/Anti-Matter-HA/blob/main/docs/screenshots/README.md)
+van die map voor de bestandsnamen en tips (gebruik een **dummy-code** — dit is openbaar).
 
-## Waar je ze toevoegt
+## Belangrijkste schermen
 
-Deze wiki is zijn eigen git-repository, los van de broncode van de add-on. Screenshots
-toevoegen:
+**Rasterweergave (QR-kaarten)**
 
-1. Ga naar **een willekeurige pagina van deze wiki → Edit**, en gebruik GitHub's
-   sleep-en-plaats afbeelding-upload in de werkbalk van de editor — GitHub slaat de
-   afbeelding op en voegt automatisch een Markdown-link toe. Dit is de makkelijkste manier
-   en vereist geen git-toegang.
-2. Of kloon de wiki-repository rechtstreeks en zet afbeeldingen in een map `images/`:
-   ```
-   git clone https://github.com/Cl3tus/Anti-Matter-HA.wiki.git
-   cd Anti-Matter-HA.wiki
-   mkdir -p images
-   cp /pad/naar/screenshot.png images/grid-view.png
-   git add images/grid-view.png
-   git commit -m "Screenshot rasterweergave toegevoegd"
-   git push
-   ```
-   Verwijs er dan vanaf elke wiki-pagina naar met:
-   ```markdown
-   ![Rasterweergave](images/grid-view.png)
-   ```
+<img src="https://raw.githubusercontent.com/Cl3tus/Anti-Matter-HA/main/docs/screenshots/nl/grid-view.png" alt="Rasterweergave" width="820">
 
-## Aanbevolen screenshots
+**Tabelweergave**
 
-Een goede set om de belangrijkste schermen van de app te dekken:
+<img src="https://raw.githubusercontent.com/Cl3tus/Anti-Matter-HA/main/docs/screenshots/nl/table-view.png" alt="Tabelweergave" width="820">
 
-- De **rasterweergave (QR-kaarten)** met een paar codes en categorieën zichtbaar.
-- De **tabelweergave** (raster/tabel-wisselknop, rechtsonder).
-- Het **Nieuw/Bewerk code-dialoogvenster**, bij voorkeur met het Matter-decodeergedeelte
-  uitgeklapt.
-- De **Connectiviteit-filterkeuzelijst** open, met de selectievakjes zichtbaar.
-- De **quickview-popup** van een code.
-- Het **Prullenbak-dialoogvenster**.
-- Het **Back-up-dialoogvenster** met een ingesteld schema.
-- Donker thema versus licht thema, naast elkaar.
+**Nieuw / Bewerk code-dialoogvenster**
 
-Zodra hier afbeeldingen staan, vervang de inhoud van deze pagina door de afbeeldingen
-(Nederlands bijschrift) en houd [Screenshots](Screenshots) gelijk (dezelfde afbeeldingen,
-Engels bijschrift) — of verwijs simpelweg terug naar die pagina als je liever geen
-afbeeldingen per taal dupliceert.
+<img src="https://raw.githubusercontent.com/Cl3tus/Anti-Matter-HA/main/docs/screenshots/nl/edit-dialog.png" alt="Code bewerken" width="500">
+
+**Connectiviteit-filter**
+
+<img src="https://raw.githubusercontent.com/Cl3tus/Anti-Matter-HA/main/docs/screenshots/nl/filter-connectivity.png" alt="Connectiviteit-filterkeuzelijst" width="500">
+
+## Home Assistant-koppeling & hulp bij koppelen
+
+**Zoekbaar apparaatveld**
+
+<img src="https://raw.githubusercontent.com/Cl3tus/Anti-Matter-HA/main/docs/screenshots/nl/ha-device-search.png" alt="Zoekbaar Home Assistant-apparaatveld" width="500">
+
+**Automatische suggestie**
+
+<img src="https://raw.githubusercontent.com/Cl3tus/Anti-Matter-HA/main/docs/screenshots/nl/ha-device-suggestion.png" alt="Voorgesteld apparaat" width="500">
+
+**Quickview met Home Assistant-knoppen**
+
+<img src="https://raw.githubusercontent.com/Cl3tus/Anti-Matter-HA/main/docs/screenshots/nl/quickview-ha-links.png" alt="Quickview met Toevoegen in Home Assistant en Open apparaat" width="440">
+
+**Schermvullende scanbare QR**
+
+<img src="https://raw.githubusercontent.com/Cl3tus/Anti-Matter-HA/main/docs/screenshots/nl/qr-fullscreen.png" alt="Schermvullende scanbare QR" width="440">
+
+## Prullenbak & back-ups
+
+**Prullenbak-dialoogvenster**
+
+<img src="https://raw.githubusercontent.com/Cl3tus/Anti-Matter-HA/main/docs/screenshots/nl/trash-dialog.png" alt="Prullenbak" width="500">
+
+**Back-up-dialoogvenster**
+
+<img src="https://raw.githubusercontent.com/Cl3tus/Anti-Matter-HA/main/docs/screenshots/nl/backup-dialog.png" alt="Back-up met schema" width="500">
