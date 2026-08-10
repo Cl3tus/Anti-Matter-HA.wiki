@@ -50,9 +50,9 @@ See [Home Assistant Link](Home-Assistant-Link).
   them at once.
 - The grid/table toggle (bottom-right, next to the code count) swaps the QR card grid for
   a filterable, spreadsheet-style table (your filters stay active).
-  - In table view, a single click on a code's **name** opens the quick-view popup.
-- In the quick-view popup, single-click the QR to enlarge it **fullscreen** for scanning; the
-  same popup can also jump into Home Assistant's *add device* flow (see
+  - Both views use the same interaction: a single click on a card or table row opens the
+    quick-view popup; a right-click opens it for editing instead.
+- In the quick-view popup, single-click the QR to enlarge it **fullscreen** for scanning (see
   [Home Assistant Link](Home-Assistant-Link)).
 - Double-click a QR image (in the grid or the quick-view popup) to open the Matter decode
   view directly.

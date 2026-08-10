@@ -26,18 +26,14 @@ suggestion only and never overwrites a link you set yourself.
 
 ## From the quick-view: pairing assist
 
-Single-click a code (a card, or a name in table view) to open its **quick-view**. This is
-built for pairing:
+A single click on a code — grid card or table row — opens its **quick-view**; a right-click
+opens it for editing instead. Quick-view is built for pairing:
 
 - **Tap the QR image** to blow it up **fullscreen** for scanning — a phone camera or Home
   Assistant reads it far more easily at that size. The **Invert** toggle still applies, so
   it stays scannable on dark screens. (Double-click still opens the Matter/Z-Wave decode
   view.)
-- **Add in Home Assistant** jumps straight to the matching integration's *add device* page
-  — Matter, Z-Wave JS or HomeKit — in a new tab. Home Assistant has no way to pre-fill the
-  setup code, so this opens the add page; you then start the flow there and scan the
-  enlarged QR.
-- **Open device in Home Assistant** also appears here when the code is linked to a device.
+- **Open device in Home Assistant** appears here when the code is linked to a device.
 
 ## How the device list is built
 

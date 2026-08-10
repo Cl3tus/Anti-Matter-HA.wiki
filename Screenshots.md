@@ -38,7 +38,7 @@ for the file names and capture tips (use a **dummy code** — these are public).
 
 **Quick-view with Home Assistant links**
 
-<img src="https://raw.githubusercontent.com/Cl3tus/Anti-Matter-HA/main/docs/screenshots/en/quickview-ha-links.png" alt="Quick-view with Add in Home Assistant and Open device buttons" width="440">
+<img src="https://raw.githubusercontent.com/Cl3tus/Anti-Matter-HA/main/docs/screenshots/en/quickview-ha-links.png" alt="Quick-view with the Open device in Home Assistant button" width="440">
 
 **Fullscreen scannable QR**
 

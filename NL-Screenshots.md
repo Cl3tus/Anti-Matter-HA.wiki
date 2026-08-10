@@ -38,7 +38,7 @@ van die map voor de bestandsnamen en tips (gebruik een **dummy-code** — dit is
 
 **Quickview met Home Assistant-knoppen**
 
-<img src="https://raw.githubusercontent.com/Cl3tus/Anti-Matter-HA/main/docs/screenshots/nl/quickview-ha-links.png" alt="Quickview met Toevoegen in Home Assistant en Open apparaat" width="440">
+<img src="https://raw.githubusercontent.com/Cl3tus/Anti-Matter-HA/main/docs/screenshots/nl/quickview-ha-links.png" alt="Quickview met de knop Open apparaat in Home Assistant" width="440">
 
 **Schermvullende scanbare QR**
 

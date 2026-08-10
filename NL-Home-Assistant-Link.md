@@ -27,18 +27,14 @@ koppeling die je zelf hebt gezet.
 
 ## Vanuit de quickview: hulp bij koppelen
 
-Klik één keer op een code (een kaart, of een naam in tabelweergave) om de **quickview** te
-openen. Die is gemaakt voor het koppelen:
+Klik één keer op een code — kaart of tabelrij — om de **quickview** te openen; rechtsklikken
+opent 'm juist om te bewerken. Quickview is gemaakt voor het koppelen:
 
 - **Tik op de QR-afbeelding** om 'm **schermvullend** te vergroten om te scannen — een
   telefooncamera of Home Assistant leest 'm op dat formaat veel makkelijker. De knop
   **Inverteren** werkt nog steeds, dus hij blijft scanbaar op donkere schermen. (Dubbelklik
   opent nog altijd de Matter/Z-Wave-decodeerweergave.)
-- **Toevoegen in Home Assistant** springt direct naar de *apparaat-toevoegen*-pagina van de
-  bijbehorende integratie — Matter, Z-Wave JS of HomeKit — in een nieuw tabblad. Home
-  Assistant kan de koppelcode niet vooraf invullen, dus dit opent de toevoegen-pagina; je
-  start daar de flow en scant de vergrote QR.
-- **Open apparaat in Home Assistant** verschijnt hier ook als de code aan een apparaat
+- **Open apparaat in Home Assistant** verschijnt hier als de code aan een apparaat
   gekoppeld is.
 
 ## Hoe de apparatenlijst wordt opgebouwd
