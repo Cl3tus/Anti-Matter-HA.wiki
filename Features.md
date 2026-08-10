@@ -50,12 +50,11 @@ See [Home Assistant Link](Home-Assistant-Link).
   them at once.
 - The grid/table toggle (bottom-right, next to the code count) swaps the QR card grid for
   a filterable, spreadsheet-style table (your filters stay active).
-  - Both views use the same interaction: a single click on a card or table row opens the
-    quick-view popup; a right-click opens it for editing instead.
-- In the quick-view popup, single-click the QR to enlarge it **fullscreen** for scanning (see
-  [Home Assistant Link](Home-Assistant-Link)).
-- Double-click a QR image (in the grid or the quick-view popup) to open the Matter decode
-  view directly.
+  - Both views use the same interaction: a double-click on a card or table row opens the
+    quick-view popup (see [Home Assistant Link](Home-Assistant-Link)); a right-click opens it
+    for editing instead.
+- Double-click a Matter/Z-Wave QR image (in the grid or the quick-view popup) to open the
+  Matter/Z-Wave decode view directly, instead of quick-view.
 - The **Invert** button (top bar) renders QR codes in a dark-friendly negative for reading
   on dark screens — its icon shows black/white to match whichever mode is active.
 

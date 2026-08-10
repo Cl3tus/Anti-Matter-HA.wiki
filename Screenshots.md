@@ -40,10 +40,6 @@ for the file names and capture tips (use a **dummy code** — these are public).
 
 <img src="https://raw.githubusercontent.com/Cl3tus/Anti-Matter-HA/main/docs/screenshots/en/quickview-ha-links.png" alt="Quick-view with the Open device in Home Assistant button" width="440">
 
-**Fullscreen scannable QR**
-
-<img src="https://raw.githubusercontent.com/Cl3tus/Anti-Matter-HA/main/docs/screenshots/en/qr-fullscreen.png" alt="Fullscreen scannable QR" width="440">
-
 ## Trash & backups
 
 **Trash dialog**

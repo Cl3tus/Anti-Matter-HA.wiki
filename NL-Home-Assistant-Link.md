@@ -27,13 +27,12 @@ koppeling die je zelf hebt gezet.
 
 ## Vanuit de quickview: hulp bij koppelen
 
-Klik één keer op een code — kaart of tabelrij — om de **quickview** te openen; rechtsklikken
+Dubbelklik op een code — kaart of tabelrij — om de **quickview** te openen; rechtsklikken
 opent 'm juist om te bewerken. Quickview is gemaakt voor het koppelen:
 
-- **Tik op de QR-afbeelding** om 'm **schermvullend** te vergroten om te scannen — een
-  telefooncamera of Home Assistant leest 'm op dat formaat veel makkelijker. De knop
-  **Inverteren** werkt nog steeds, dus hij blijft scanbaar op donkere schermen. (Dubbelklik
-  opent nog altijd de Matter/Z-Wave-decodeerweergave.)
+- De QR staat groot in de popup, met de knop **Inverteren** nog steeds beschikbaar zodat hij
+  scanbaar blijft op donkere schermen. Dubbelklikken op een Matter/Z-Wave-QR-afbeelding
+  (kaart of quickview) opent daar de decodeerweergave in plaats van de quickview.
 - **Open apparaat in Home Assistant** verschijnt hier als de code aan een apparaat
   gekoppeld is.
 

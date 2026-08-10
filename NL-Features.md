@@ -53,12 +53,11 @@ Zie [Home Assistant-koppeling](NL-Home-Assistant-Link).
 - De raster/tabel-wisselknop (rechtsonder, naast het aantal codes) wisselt het
   QR-kaartenraster om voor een filterbare, spreadsheet-achtige tabel (je filters blijven
   actief).
-  - Beide weergaven werken hetzelfde: één klik op een kaart of tabelrij opent de
-    quickview-popup; rechtsklikken opent 'm juist om te bewerken.
-- In de quickview-popup vergroot je met één klik op de QR deze **schermvullend** om te
-  scannen (zie [Home Assistant-koppeling](NL-Home-Assistant-Link)).
-- Dubbelklik op een QR-afbeelding (in het raster of in de quickview-popup) om direct de
-  Matter-decodeerweergave te openen.
+  - Beide weergaven werken hetzelfde: dubbelklik op een kaart of tabelrij opent de
+    quickview-popup (zie [Home Assistant-koppeling](NL-Home-Assistant-Link)); rechtsklikken
+    opent 'm juist om te bewerken.
+- Dubbelklik op een Matter/Z-Wave-QR-afbeelding (in het raster of in de quickview-popup) om
+  daar direct de Matter/Z-Wave-decodeerweergave te openen, in plaats van de quickview.
 - De **Negatief**-knop (bovenbalk) toont QR-codes in negatief voor beter lezen op donkere
   schermen — het icoon toont zwart/wit passend bij de actieve stand.
 
