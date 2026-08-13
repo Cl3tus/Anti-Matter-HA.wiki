@@ -30,8 +30,10 @@ A double-click on a code — grid card or table row — opens its **quick-view**
 opens it for editing instead. Quick-view is built for pairing:
 
 - The QR is shown large right in the popup, with the **Invert** toggle still available so it
-  stays scannable on dark screens. Double-clicking a Matter/Z-Wave QR image (grid card or
-  quick-view) opens the decode view there instead of quick-view.
+  stays scannable on dark screens. Double-clicking the QR image *inside* quick-view (Matter/
+  Z-Wave only) opens the decode view there instead — from the grid or table, double-clicking
+  a card/row always opens quick-view; reach decode from a card via its small decode icon
+  (shown on hover) instead.
 - **Open device in Home Assistant** appears here when the code is linked to a device.
 
 ## How the device list is built

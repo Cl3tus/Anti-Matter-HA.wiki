@@ -4,13 +4,18 @@
 
 ## Adding a code
 
-- **New** (top bar) opens the code dialog. Pick the protocol — **Matter**, **HomeKit** or
-  **Z-Wave** — fill in the name, and paste the manual code and/or QR payload.
+- **New** (top bar) opens the code dialog. Pick the protocol — **Matter**, **HomeKit**,
+  **Z-Wave** or **Other** — fill in the name, and paste the manual code and/or QR payload.
+- **Other** covers anything Anti-Matter doesn't natively parse (Tuya, Wyze, Zigbee 3.0, …):
+  type a free-text **Standard** name plus a manual code/QR payload, stored and shown as-is,
+  no validation. A recognized name ("Zigbee", "Tuya") shows that standard's own logo on the
+  card, same as the native protocols; anything else shows the typed name as plain text.
 - **Scan** (top bar, or the Scan/Upload buttons inside the dialog) opens the camera. Point
   it at the QR on the device or its manual. On phones the rear camera is used, with
   **pinch-to-zoom** (two fingers) and **tap-to-focus** where the browser/camera supports
   it. If the camera can't be used, **Upload a photo** instead — fully offline, nothing is
-  loaded from a CDN.
+  loaded from a CDN. A QR that doesn't match Matter/HomeKit/Z-Wave is captured as an
+  **Other** code instead of being rejected.
 - **Category** has an inline **+** next to the dropdown to create a new category without
   leaving the form; it's selected automatically once saved.
 - **Device details**: device type (a suggest-dropdown — light, switch, sensor, lock,
@@ -27,8 +32,8 @@ resolved vendor/product name **auto-fills Device vendor / Device product** — b
 while those fields are still empty or untouched; typing something by hand always wins and
 is never overwritten.
 
-You can also open the decode view directly by double-clicking the QR image on a card or in
-the quick-view popup, or via the small decode icon on Matter cards.
+You can also open the decode view directly via the small decode icon on a Matter card (shown
+on hover), or by double-clicking the QR image *inside* the quick-view popup.
 
 ## Duplicate detection
 
@@ -53,8 +58,9 @@ See [Home Assistant Link](Home-Assistant-Link).
   - Both views use the same interaction: a double-click on a card or table row opens the
     quick-view popup (see [Home Assistant Link](Home-Assistant-Link)); a right-click opens it
     for editing instead.
-- Double-click a Matter/Z-Wave QR image (in the grid or the quick-view popup) to open the
-  Matter/Z-Wave decode view directly, instead of quick-view.
+- Double-click a Matter/Z-Wave QR image *inside* the quick-view popup to open the decode view
+  there instead. From the grid or table, double-clicking always opens quick-view — reach
+  decode from a card via its small decode icon (shown on hover) instead.
 - The **Invert** button (top bar) renders QR codes in a dark-friendly negative for reading
   on dark screens — its icon shows black/white to match whichever mode is active.
 

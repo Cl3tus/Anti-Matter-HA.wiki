@@ -5,12 +5,19 @@
 ## Een code toevoegen
 
 - **Nieuw** (bovenbalk) opent het code-dialoogvenster. Kies het protocol — **Matter**,
-  **HomeKit** of **Z-Wave** — vul de naam in, en plak de handmatige code en/of QR-payload.
+  **HomeKit**, **Z-Wave** of **Overig** — vul de naam in, en plak de handmatige code en/of
+  QR-payload.
+- **Overig** is voor standaarden die Anti-Matter niet zelf herkent (Tuya, Wyze, Zigbee 3.0,
+  …): typ een vrije **Standaard**-naam plus een handmatige code/QR-payload, opgeslagen en
+  getoond zoals ingevoerd, zonder validatie. Een herkende naam ("Zigbee", "Tuya") toont het
+  eigen logo van die standaard op de kaart, net als bij de native protocollen; elke andere
+  naam wordt als platte tekst getoond.
 - **Scannen** (bovenbalk, of de Scan/Upload-knoppen in het dialoogvenster) opent de camera.
   Richt 'm op de QR-code op het apparaat of de handleiding. Op telefoons wordt de
   achtercamera gebruikt, met **pinch-to-zoom** (twee vingers) en **tik-om-scherp-te-stellen**
   waar de browser/camera dat ondersteunt. Werkt de camera niet, gebruik dan **Upload een
-  foto** — volledig offline, er wordt niets van een CDN geladen.
+  foto** — volledig offline, er wordt niets van een CDN geladen. Een QR die niet bij
+  Matter/HomeKit/Z-Wave past, wordt als **Overig**-code opgeslagen in plaats van geweigerd.
 - **Categorie** heeft een **+** naast de keuzelijst om direct een nieuwe categorie aan te
   maken zonder het formulier te verlaten; deze wordt automatisch geselecteerd na opslaan.
 - **Apparaatgegevens**: apparaattype (een suggestie-keuzelijst — light, switch, sensor,
@@ -28,8 +35,9 @@ productpagina, supportpagina) ook getoond. De gevonden fabrikant-/productnaam vu
 **automatisch Fabrikant / Productnaam** in — maar alleen zolang die velden nog leeg of
 onaangeraakt zijn; handmatig typen wint altijd en wordt nooit overschreven.
 
-Je kunt de decodeerweergave ook direct openen door dubbel te klikken op de QR-afbeelding
-op een kaart of in de quickview-popup, of via het kleine decodeer-icoon op Matter-kaarten.
+Je kunt de decodeerweergave ook direct openen via het kleine decodeer-icoon op een
+Matter-kaart (zichtbaar bij hover), of door dubbel te klikken op de QR-afbeelding *binnen*
+de quickview-popup.
 
 ## Detectie van dubbele codes
 
@@ -56,8 +64,10 @@ Zie [Home Assistant-koppeling](NL-Home-Assistant-Link).
   - Beide weergaven werken hetzelfde: dubbelklik op een kaart of tabelrij opent de
     quickview-popup (zie [Home Assistant-koppeling](NL-Home-Assistant-Link)); rechtsklikken
     opent 'm juist om te bewerken.
-- Dubbelklik op een Matter/Z-Wave-QR-afbeelding (in het raster of in de quickview-popup) om
-  daar direct de Matter/Z-Wave-decodeerweergave te openen, in plaats van de quickview.
+- Dubbelklik op een Matter/Z-Wave-QR-afbeelding *binnen* de quickview-popup om daar de
+  decodeerweergave te openen. Vanuit het raster of de tabel opent dubbelklikken altijd de
+  quickview — gebruik het kleine decodeer-icoon (zichtbaar bij hover) op een kaart om bij
+  decode te komen.
 - De **Negatief**-knop (bovenbalk) toont QR-codes in negatief voor beter lezen op donkere
   schermen — het icoon toont zwart/wit passend bij de actieve stand.
 
