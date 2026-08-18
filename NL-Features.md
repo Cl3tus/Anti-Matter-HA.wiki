@@ -5,13 +5,14 @@
 ## Een code toevoegen
 
 - **Nieuw** (bovenbalk) opent het code-dialoogvenster. Kies het protocol — **Matter**,
-  **HomeKit**, **Z-Wave** of **Overig** — vul de naam in, en plak de handmatige code en/of
-  QR-payload.
-- **Overig** is voor standaarden die Anti-Matter niet zelf herkent (Tuya, Wyze, Zigbee 3.0,
-  …): typ een vrije **Standaard**-naam plus een handmatige code/QR-payload, opgeslagen en
+  **Z-Wave**, **Zigbee**, **HomeKit**, **Tuya** of **Overig** — vul de naam in, en plak de
+  handmatige code en/of QR-payload.
+- Zigbee en Tuya krijgen hun eigen kaart met logo, net als Matter/HomeKit/Z-Wave — onder
+  water worden ze opgeslagen zoals **Overig** (protocol "other" plus een standaardnaam).
+- **Overig** is voor standaarden die Anti-Matter niet zelf herkent (Wyze, Zigbee 3.0, …):
+  typ een vrije **Standaard**-naam plus een handmatige code/QR-payload, opgeslagen en
   getoond zoals ingevoerd, zonder validatie. Een herkende naam ("Zigbee", "Tuya") toont het
-  eigen logo van die standaard op de kaart, net als bij de native protocollen; elke andere
-  naam wordt als platte tekst getoond.
+  eigen logo van die standaard op de kaart; elke andere naam wordt als platte tekst getoond.
 - **Scannen** (bovenbalk, of de Scan/Upload-knoppen in het dialoogvenster) opent de camera.
   Richt 'm op de QR-code op het apparaat of de handleiding. Op telefoons wordt de
   achtercamera gebruikt, met **pinch-to-zoom** (twee vingers) en **tik-om-scherp-te-stellen**
@@ -64,6 +65,9 @@ Zie [Home Assistant-koppeling](NL-Home-Assistant-Link).
   - Beide weergaven werken hetzelfde: dubbelklik op een kaart of tabelrij opent de
     quickview-popup (zie [Home Assistant-koppeling](NL-Home-Assistant-Link)); rechtsklikken
     opent 'm juist om te bewerken.
+- In de rasterweergave staat linksonder in de statusbalk een zoomregelaar: −/+-knoppen, een
+  percentage dat bij klikken een keuzelijst met 50–150% opent, en een reset-naar-100%-knop.
+  Ctrl+scrollen (of knijpen op een trackpad) zoomt ook. Niet zichtbaar in de tabelweergave.
 - Dubbelklik op een Matter/Z-Wave-QR-afbeelding *binnen* de quickview-popup om daar de
   decodeerweergave te openen. Vanuit het raster of de tabel opent dubbelklikken altijd de
   quickview — gebruik het kleine decodeer-icoon (zichtbaar bij hover) op een kaart om bij

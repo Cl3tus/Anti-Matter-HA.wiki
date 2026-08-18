@@ -4,12 +4,15 @@
 
 ## Adding a code
 
-- **New** (top bar) opens the code dialog. Pick the protocol — **Matter**, **HomeKit**,
-  **Z-Wave** or **Other** — fill in the name, and paste the manual code and/or QR payload.
-- **Other** covers anything Anti-Matter doesn't natively parse (Tuya, Wyze, Zigbee 3.0, …):
-  type a free-text **Standard** name plus a manual code/QR payload, stored and shown as-is,
-  no validation. A recognized name ("Zigbee", "Tuya") shows that standard's own logo on the
-  card, same as the native protocols; anything else shows the typed name as plain text.
+- **New** (top bar) opens the code dialog. Pick the protocol — **Matter**, **Z-Wave**,
+  **Zigbee**, **HomeKit**, **Tuya** or **Other** — fill in the name, and paste the manual
+  code and/or QR payload.
+- Zigbee and Tuya get their own branded card, same as Matter/HomeKit/Z-Wave — under the
+  hood they're stored the same way as **Other** (protocol "other" plus a standard name).
+- **Other** covers anything Anti-Matter doesn't natively parse (Wyze, Zigbee 3.0, …): type
+  a free-text **Standard** name plus a manual code/QR payload, stored and shown as-is, no
+  validation. A recognized name ("Zigbee", "Tuya") shows that standard's own logo on the
+  card; anything else shows the typed name as plain text.
 - **Scan** (top bar, or the Scan/Upload buttons inside the dialog) opens the camera. Point
   it at the QR on the device or its manual. On phones the rear camera is used, with
   **pinch-to-zoom** (two fingers) and **tap-to-focus** where the browser/camera supports
@@ -58,6 +61,9 @@ See [Home Assistant Link](Home-Assistant-Link).
   - Both views use the same interaction: a double-click on a card or table row opens the
     quick-view popup (see [Home Assistant Link](Home-Assistant-Link)); a right-click opens it
     for editing instead.
+- In grid view, the bottom-left status bar has a zoom control: −/+ buttons, a percentage
+  that opens a 50–150% preset dropdown when clicked, and a reset-to-100% button. Ctrl+scroll
+  (or a trackpad pinch) also zooms. Not shown in table view.
 - Double-click a Matter/Z-Wave QR image *inside* the quick-view popup to open the decode view
   there instead. From the grid or table, double-clicking always opens quick-view — reach
   decode from a card via its small decode icon (shown on hover) instead.
